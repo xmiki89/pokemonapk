@@ -1,7 +1,7 @@
 {
     "package":  "it.vallemiele.fattoria",
-    "versionCode":  2,
-    "version":  "1.0.1",
-    "sha256":  "e209d8496bccdc039f3a10c1010e6d6335ecc2f7eb5bcd167b30f2e64ab576c4",
-    "bytes":  65782953
+    "versionCode":  3,
+    "version":  "1.0.2",
+    "sha256":  "592ecefd2137b388d9a5c52610bd82e91748620fba6a4787ada5cefc14744aa6",
+    "bytes":  65787049
 }
